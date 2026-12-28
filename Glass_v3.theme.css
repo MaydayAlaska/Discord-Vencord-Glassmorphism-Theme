@@ -1,5 +1,5 @@
 /*
-  @version 4.6.4
+  @version 4.7.0
   @description Glassmorphism for Discord/Vencord.
  */
 
@@ -140,7 +140,7 @@ html, body,
 #app-mount,
 #app-mount > [class^="app_"],
 #app-mount > [class^="app_"] > [class^="bg_"],
-#app-mount .bg__960e4 {
+#app-mount .bg_Fd0FEH {
     background: transparent !important;
     background-color: transparent !important;
     background-image: none !important;
@@ -148,19 +148,18 @@ html, body,
     border: none !important;
 }
 
-#app-mount .bg__960e4::after,
-#app-mount .bg__960e4::before {
+#app-mount .bg_Fd0FEH::after,
+#app-mount .bg_Fd0FEH::before {
     content: none !important;
     display: none !important;
 }
 
 /* Barra superiore trascinabile e fissa (titlebar drag area) */
-#app-mount [class^="titleBar_"],
-#app-mount [class*="titleBar_"],
-#app-mount .typeWindows_a934d8,
+#app-mount .titleBar_gnMEnp,
+#app-mount .typeWindows_gnMEnp,
 #app-mount [class*="typeWindows_"],
-#app-mount .bar_c38106,
-#app-mount [class*="bar_c38106"] {
+#app-mount .bar_3zSH5d,
+#app-mount [class*="bar_3zSH5d"] {
     background: transparent !important;
     height: var(--top-bar-height) !important;
     -webkit-app-region: drag !important;
@@ -179,8 +178,8 @@ html, body,
 /* ============================================================
    TASTI FINESTRA STILIZZATI (FISSI IN ALTO A DESTRA IN OGNI VISTA)
    ============================================================ */
-#app-mount .winButtons_c38106,
-#app-mount .winButtonsWithDivider_c38106,
+#app-mount .winButtons_3zSH5d,
+#app-mount .winButtonsWithDivider_3zSH5d,
 #app-mount [class*="winButtons_"] {
     position: fixed !important;
     top: 0 !important;
@@ -204,30 +203,29 @@ html, body,
 }
 
 /* Nasconde il tasto guida/supporto per evitare sovrapposizioni o doppioni */
-#app-mount .trailing_c38106 > a[href*="support.discord.com"],
+#app-mount .trailing_3zSH5d > a[href*="support.discord.com"],
 #app-mount a[href*="support.discord.com"] {
     display: none !important;
 }
 
 /* Assicura che i tasti finestra e la barra superiore rimangano SEMPRE fissi e visibili:
    in ogni canale, inclusi canali vocali, video streaming, chiamate e stati di inattività (idle) */
-#app-mount [class^="titleBar_"],
-#app-mount [class*="titleBar_"],
-#app-mount .typeWindows_a934d8,
+#app-mount .titleBar_gnMEnp,
+#app-mount .typeWindows_gnMEnp,
 #app-mount [class*="typeWindows_"],
-#app-mount .bar_c38106,
-#app-mount [class*="bar_c38106"],
-#app-mount .winButtons_c38106,
-#app-mount .winButtonsWithDivider_c38106,
+#app-mount .bar_3zSH5d,
+#app-mount [class*="bar_3zSH5d"],
+#app-mount .winButtons_3zSH5d,
+#app-mount .winButtonsWithDivider_3zSH5d,
 #app-mount [class*="winButtons_"],
 #app-mount [class*="winButton_"],
-.base__5e434 .trailing_c38106,
-.popout__0bd4a .trailing_c38106,
-#app-mount .trailing_c38106,
+.base_pog62O .trailing_3zSH5d,
+.popout_9Aa-7R .trailing_3zSH5d,
+#app-mount .trailing_3zSH5d,
 #app-mount [class*="trailing_"],
-#app-mount [class*="idle_"] [class*="titleBar_"],
+#app-mount [class*="idle_"] .titleBar_gnMEnp,
 #app-mount [class*="idle_"] [class*="typeWindows_"],
-#app-mount [class*="idle_"] [class*="bar_c38106"],
+#app-mount [class*="idle_"] [class*="bar_3zSH5d"],
 #app-mount [class*="idle_"] [class*="winButtons_"],
 #app-mount [class*="idle_"] [class*="winButton_"],
 #app-mount [class*="idle_"] [class*="trailing_"],
@@ -235,9 +233,9 @@ html, body,
 #app-mount [class*="videoControls_"] [class*="winButton_"],
 #app-mount [class*="callContainer_"] [class*="winButtons_"],
 #app-mount [class*="callContainer_"] [class*="winButton_"],
-[class*="idle_"] #app-mount [class*="titleBar_"],
+[class*="idle_"] #app-mount .titleBar_gnMEnp,
 [class*="idle_"] #app-mount [class*="typeWindows_"],
-[class*="idle_"] #app-mount [class*="bar_c38106"],
+[class*="idle_"] #app-mount [class*="bar_3zSH5d"],
 [class*="idle_"] #app-mount [class*="winButtons_"],
 [class*="idle_"] #app-mount [class*="winButton_"],
 [class*="idle_"] #app-mount [class*="trailing_"] {
@@ -315,8 +313,8 @@ html, body,
     transition: none !important;
 }
 
-#app-mount .winButtonsWithDivider_c38106::before,
-#app-mount .winButtonsWithDivider_c38106::after,
+#app-mount .winButtonsWithDivider_3zSH5d::before,
+#app-mount .winButtonsWithDivider_3zSH5d::after,
 #app-mount [class*="winButtonsWithDivider_"]::before,
 #app-mount [class*="winButtonsWithDivider_"]::after {
     display: none !important;
@@ -324,7 +322,7 @@ html, body,
 }
 
 /* Base pulsante */
-#app-mount .winButton_c38106,
+#app-mount .winButton_3zSH5d,
 #app-mount [class*="winButton_"] {
     width: 32px !important;
     height: 22px !important;
@@ -344,7 +342,7 @@ html, body,
 }
 
 /* Icona svg interna nitida */
-#app-mount .winButton_c38106 svg,
+#app-mount .winButton_3zSH5d svg,
 #app-mount [class*="winButton_"] svg {
     width: 11px !important;
     height: 11px !important;
@@ -354,27 +352,27 @@ html, body,
 }
 
 /* Hover universale satinato */
-#app-mount .winButton_c38106:hover,
+#app-mount .winButton_3zSH5d:hover,
 #app-mount [class*="winButton_"]:hover {
     background-color: rgba(255, 255, 255, 0.12) !important;
     color: #ffffff !important;
 }
 
-#app-mount .winButton_c38106:hover svg,
+#app-mount .winButton_3zSH5d:hover svg,
 #app-mount [class*="winButton_"]:hover svg {
     transform: scale(1.08);
     filter: drop-shadow(0 1px 4px rgba(255, 255, 255, 0.25)) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.50)) !important;
 }
 
 /* Hover specifico tasto di chiusura in rosso soft glass */
-#app-mount .winButtonClose_c38106:hover,
+#app-mount .winButtonClose_3zSH5d:hover,
 #app-mount [class*="winButtonClose_"]:hover {
     background-color: rgba(255, 69, 58, 0.25) !important;
     color: #ff6961 !important;
 }
 
 /* Active */
-#app-mount .winButton_c38106:active,
+#app-mount .winButton_3zSH5d:active,
 #app-mount [class*="winButton_"]:active {
     background-color: rgba(255, 255, 255, 0.18) !important;
     transform: scale(0.96) !important;
@@ -387,15 +385,15 @@ html, body,
 #app-mount .container__2637a,
 #app-mount [class^="base_"],
 #app-mount [class^="content_"],
-#app-mount .chat__52833,
-#app-mount .chat_f75fb0,
-#app-mount .chatContent_f75fb0,
+#app-mount .chat_z_gUBg,
+#app-mount .chat_z_gUBg,
+#app-mount .chatContent_z_gUBg,
 #app-mount [class^="chat_"],
-#app-mount .wrapper_cb9592,
-#app-mount .callContainer_cb9592,
-#app-mount .root_bfe55a,
-#app-mount .videoGridWrapper_a21736,
-#app-mount .scroller_affa7e,
+#app-mount .wrapper_hbKzX7,
+#app-mount .callContainer_hbKzX7,
+#app-mount .root_rTsZa_,
+#app-mount .videoGridWrapper_QKgWuD,
+#app-mount .scroller_EwKtHG,
 #app-mount [class*="callContainer_"],
 #app-mount [class*="videoControls_"] {
     background: transparent !important;
@@ -407,10 +405,10 @@ html, body,
 /* ============================================================
    RIMOZIONE TOTALE SFONDO VIOLA, CANVAS ED ELLISSI ANIMATE
    ============================================================ */
-#app-mount .container__5aa3a,
-#app-mount [class*="container__5aa3a"],
-#app-mount .content__5aa3a,
-#app-mount [class*="content__5aa3a"],
+#app-mount .container_mBjXoo,
+#app-mount [class*="container_mBjXoo"],
+#app-mount .content_mBjXoo,
+#app-mount [class*="content_mBjXoo"],
 #app-mount [class*="pulseGradient_"],
 #app-mount [class*="voiceChannelEffectsContainer_"],
 #app-mount [class*="effectsWrapper_"] {
@@ -419,10 +417,10 @@ html, body,
     box-shadow: none !important;
 }
 
-#app-mount .gradientBackground__41626,
-#app-mount [class*="gradientBackground__41626"],
-#app-mount [class*="Ellipse__41626"],
-#app-mount .container__5aa3a canvas,
+#app-mount .gradientBackground_H9Q8qm,
+#app-mount [class*="gradientBackground_H9Q8qm"],
+#app-mount [class*="Ellipse_"],
+#app-mount .container_mBjXoo canvas,
 #app-mount [class*="pulseGradient_"] canvas {
     display: none !important;
     opacity: 0 !important;
@@ -430,35 +428,35 @@ html, body,
 }
 
 /* Reset per schermata termine streaming (divano e card video) */
-#app-mount .container__29209,
-#app-mount [class*="container__29209"],
-#app-mount .content__29209,
-#app-mount .tile__2f4f7,
-#app-mount .tileChild__2f4f7,
-#app-mount .tile_eaee1d,
-#app-mount .wrapper__2f4f7,
-#app-mount .tileSizer_d6271c,
-#app-mount [class*="tile__2f4f7"],
-#app-mount [class*="tileChild__2f4f7"],
-#app-mount [class*="wrapper__2f4f7"] {
+#app-mount .container_XFjmsP,
+#app-mount [class*="container_XFjmsP"],
+#app-mount .content_XFjmsP,
+#app-mount .tile_7NOr2f,
+#app-mount .tileChild_7NOr2f,
+#app-mount .tile_4t9IV3,
+#app-mount .wrapper_7NOr2f,
+#app-mount .tileSizer_xFRALB,
+#app-mount [class*="tile_7NOr2f"],
+#app-mount [class*="tileChild_7NOr2f"],
+#app-mount [class*="wrapper_7NOr2f"] {
     background: transparent !important;
     background-color: transparent !important;
     box-shadow: none !important;
 }
 
 /* Rimuove i bordi squadrati scuri attorno al tile dello stream */
-#app-mount .border__2f4f7,
-#app-mount [class*="border__2f4f7"] {
+#app-mount .border_7NOr2f,
+#app-mount [class*="border_7NOr2f"] {
     border: none !important;
     box-shadow: none !important;
 }
 
 /* Rimuove i gradienti nero-fumo sopra e sotto i controlli chiamata */
-#app-mount .gradientTop_bfe55a,
+#app-mount .gradientTop_rTsZa_,
 #app-mount [class*="gradientTop_"],
-#app-mount .gradientBottom_bfe55a,
+#app-mount .gradientBottom_rTsZa_,
 #app-mount [class*="gradientBottom_"],
-#app-mount .gradientContainer_bfe55a,
+#app-mount .gradientContainer_rTsZa_,
 #app-mount [class*="gradientContainer_"] {
     background: transparent !important;
     display: none !important;
@@ -467,8 +465,8 @@ html, body,
 /* ============================================================
    ARROTONDAMENTO COMPLETO E SIMMETRICO MESSAGES WRAPPER
    ============================================================ */
-#app-mount .messagesWrapper__36d07,
-#app-mount .messagesWrapper__36d07.group-spacing-16,
+#app-mount .messagesWrapper_8AE1Qq,
+#app-mount .messagesWrapper_8AE1Qq.group-spacing-16,
 #app-mount [class*="messagesWrapper_"] {
     border-radius: var(--radius-lg) !important;
     border-top: 1px solid var(--border) !important;
@@ -498,7 +496,7 @@ div#app-mount [class*="guilds_"] [class*="scroller_"] {
     align-items: center !important;
 }
 
-div#app-mount [class*="guilds_"] .listItem__650eb,
+div#app-mount [class*="guilds_"] .listItem_rwEpIL,
 div#app-mount [class*="guilds_"] [class*="listItem_"] {
     width: 100% !important;
     display: flex !important;
@@ -509,7 +507,7 @@ div#app-mount [class*="guilds_"] [class*="listItem_"] {
     position: relative !important;
 }
 
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388,
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq,
 div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] {
     width: 100% !important;
     position: relative !important;
@@ -518,9 +516,9 @@ div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] {
     align-items: center !important;
 }
 
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .pill__650eb,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .pill__650eb,
-div#app-mount [class*="guilds_"] .listItem__650eb .pill__650eb {
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq [class*="pill_"],
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] [class*="pill_"],
+div#app-mount [class*="guilds_"] .listItem_rwEpIL [class*="pill_"] {
     position: absolute !important;
     left: 0px !important;
     top: 0px !important;
@@ -531,17 +529,17 @@ div#app-mount [class*="guilds_"] .listItem__650eb .pill__650eb {
     width: auto !important;
 }
 
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 span[class*="item_"],
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq span[class*="item_"],
 div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] span[class*="item_"],
-div#app-mount [class*="guilds_"] .listItem__650eb span[class*="item_"] {
+div#app-mount [class*="guilds_"] .listItem_rwEpIL span[class*="item_"] {
     margin-left: 0px !important;
 }
 
 /* Icona Home (DM): Satinato chiaro e blurrato privo di bordi/ombre residue */
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .wrapper_cc5dd2:hover .childWrapper__6e9f8,
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .wrapper_cc5dd2.selected_cc5dd2 .childWrapper__6e9f8,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_cc5dd2:hover .childWrapper__6e9f8,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_cc5dd2.selected_cc5dd2 .childWrapper__6e9f8 {
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq .wrapper_hqZPsU:hover .childWrapper_JJ-hgR,
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq .wrapper_hqZPsU[class*="selected_"] .childWrapper_JJ-hgR,
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_hqZPsU:hover .childWrapper_JJ-hgR,
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_hqZPsU[class*="selected_"] .childWrapper_JJ-hgR {
     background-color: rgba(255, 255, 255, 0.20) !important;
     backdrop-filter: blur(28px) !important;
     -webkit-backdrop-filter: blur(28px) !important;
@@ -550,27 +548,27 @@ div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrap
     box-shadow: none !important;
 }
 
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .wrapper_cc5dd2 .childWrapper__6e9f8::before,
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .wrapper_cc5dd2 .childWrapper__6e9f8::after,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_cc5dd2 .childWrapper__6e9f8::before,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_cc5dd2 .childWrapper__6e9f8::after {
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq .wrapper_hqZPsU .childWrapper_JJ-hgR::before,
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq .wrapper_hqZPsU .childWrapper_JJ-hgR::after,
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_hqZPsU .childWrapper_JJ-hgR::before,
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_hqZPsU .childWrapper_JJ-hgR::after {
     display: none !important;
     content: none !important;
     border: none !important;
     box-shadow: none !important;
 }
 
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .wrapper_cc5dd2:hover .childWrapper__6e9f8 svg,
-div#app-mount [class*="guilds_"] .tutorialContainer__1f388 .wrapper_cc5dd2.selected_cc5dd2 .childWrapper__6e9f8 svg,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_cc5dd2:hover .childWrapper__6e9f8 svg,
-div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_cc5dd2.selected_cc5dd2 .childWrapper__6e9f8 svg {
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq .wrapper_hqZPsU:hover .childWrapper_JJ-hgR svg,
+div#app-mount [class*="guilds_"] .tutorialContainer_1IyMuq .wrapper_hqZPsU[class*="selected_"] .childWrapper_JJ-hgR svg,
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_hqZPsU:hover .childWrapper_JJ-hgR svg,
+div#app-mount [class*="guilds_"] div[data-list-item-id="guildsnav___home"] .wrapper_hqZPsU[class*="selected_"] .childWrapper_JJ-hgR svg {
     color: rgba(255, 255, 255, 0.95) !important;
     fill: currentColor !important;
     filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.35)) !important;
 }
 
 /* Wrapper cartella */
-div#app-mount [class*="guilds_"] .folderGroup__48112,
+div#app-mount [class*="guilds_"] .folderGroup_RTMSuZ,
 div#app-mount [class*="folderGroup_"] {
     position: relative !important;
     width: 100% !important;
@@ -583,7 +581,7 @@ div#app-mount [class*="folderGroup_"] {
 }
 
 /* Sfondo cartella centrato */
-div#app-mount [class*="guilds_"] .folderGroupBackground__48112,
+div#app-mount [class*="guilds_"] .folderGroupBackground_RTMSuZ,
 div#app-mount [class*="folderGroupBackground_"] {
     position: absolute !important;
     left: 0 !important;
@@ -595,8 +593,8 @@ div#app-mount [class*="folderGroupBackground_"] {
 }
 
 /* Icona/Pulsante cartella */
-div#app-mount [class*="guilds_"] .folderHeader__48112,
-div#app-mount [class*="folderButton__48112"] {
+div#app-mount [class*="guilds_"] .folderHeader_RTMSuZ,
+div#app-mount [class*="folderButton_RTMSuZ"] {
     display: flex !important;
     justify-content: center !important;
     align-items: center !important;
@@ -604,7 +602,7 @@ div#app-mount [class*="folderButton__48112"] {
 }
 
 /* Lista interna cartella */
-div#app-mount [class*="guilds_"] .folderGuildsList__48112,
+div#app-mount [class*="guilds_"] .folderGuildsList_RTMSuZ,
 div#app-mount [class*="folderGuildsList_"] {
     width: 100% !important;
     display: flex !important;
@@ -618,7 +616,7 @@ div#app-mount [class*="folderGuildsList_"] {
 /* ============================================================
    PANNELLO STATO VOCALE, STREAM E ACCOUNT UTENTE (panels__5e434)
    ============================================================ */
-#app-mount .panels__5e434 {
+#app-mount .panels_pog62O {
     overflow: hidden !important;
     display: flex !important;
     flex-direction: column !important;
@@ -626,8 +624,8 @@ div#app-mount [class*="folderGuildsList_"] {
 }
 
 /* Pannello Stream/Attività: se vuoto scompare del tutto senza lasciare vuoti */
-#app-mount .panels__5e434 .panel__5dec7.activityPanel__5e434:empty,
-#app-mount .panels__5e434 [class*="activityPanel_"]:empty {
+#app-mount .panels_pog62O .panel_8eCwJY.activityPanel_pog62O:empty,
+#app-mount .panels_pog62O [class*="activityPanel_"]:empty {
     display: none !important;
     height: 0 !important;
     min-height: 0 !important;
@@ -635,26 +633,26 @@ div#app-mount [class*="folderGuildsList_"] {
     margin: 0 !important;
 }
 
-#app-mount .panels__5e434 .panel__5dec7.activityPanel__5e434:not(:empty),
-#app-mount .panels__5e434 [class*="activityPanel_"]:not(:empty) {
+#app-mount .panels_pog62O .panel_8eCwJY.activityPanel_pog62O:not(:empty),
+#app-mount .panels_pog62O [class*="activityPanel_"]:not(:empty) {
     min-height: 54px !important;
     box-sizing: border-box !important;
 }
 
-#app-mount .panels__5e434 .panel__5dec7.activityPanel__5e434 .body__5dec7,
-#app-mount .panels__5e434 [class*="activityPanel_"] [class*="body_"] {
+#app-mount .panels_pog62O .panel_8eCwJY.activityPanel_pog62O .body_8eCwJY,
+#app-mount .panels_pog62O [class*="activityPanel_"] [class*="body_"] {
     padding: 10px 10px !important;
     align-items: center !important;
     box-sizing: border-box !important;
 }
 
-#app-mount .panels__5e434 .gameWrapper__5dec7 {
+#app-mount .panels_pog62O .gameWrapper_8eCwJY {
     align-items: center !important;
 }
 
 /* Box connessione vocale: collassa istantaneamente a 0 quando esci dalla chiamata */
-#app-mount .panels__5e434 .wrapper_e131a9:empty,
-#app-mount .panels__5e434 [class*="wrapper_e131a9"]:empty {
+#app-mount .panels_pog62O .wrapper_9U6LUN:empty,
+#app-mount .panels_pog62O [class*="wrapper_9U6LUN"]:empty {
     display: none !important;
     height: 0 !important;
     min-height: 0 !important;
@@ -662,23 +660,23 @@ div#app-mount [class*="folderGuildsList_"] {
     margin: 0 !important;
 }
 
-#app-mount .panels__5e434 .wrapper_e131a9:not(:empty) {
+#app-mount .panels_pog62O .wrapper_9U6LUN:not(:empty) {
     padding: 10px 10px 6px 10px !important;
     box-sizing: border-box !important;
 }
 
 /* Icona ping e stato connessione allineata all'interno del box */
-#app-mount .panels__5e434 .rtcConnectionStatusWrapper__06d62 {
+#app-mount .panels_pog62O .rtcConnectionStatusWrapper_4LJE6I {
     padding: 0 !important;
     margin: 0 !important;
 }
 
-#app-mount .panels__5e434 .clickablePing__06d62 {
+#app-mount .panels_pog62O .clickablePing_4LJE6I {
     margin-left: 2px !important;
 }
 
 /* Fila dei 4 pulsanti rapidi (webcam, schermo, ecc.): respiro dalla barra sotto */
-#app-mount .panels__5e434 .actionButtons_e131a9 {
+#app-mount .panels_pog62O .actionButtons_9U6LUN {
     margin-top: 8px !important;
     margin-bottom: 8px !important;
     padding: 0 2px !important;
@@ -686,14 +684,14 @@ div#app-mount [class*="folderGuildsList_"] {
 }
 
 /* Box profilo utente in basso: centrato e simmetrico */
-#app-mount .panels__5e434 .container__37e49 {
+#app-mount .panels_pog62O .container_g6VwXp {
     padding: 8px 10px !important;
     box-sizing: border-box !important;
     height: auto !important;
 }
 
 /* Pulsanti audio (microfono, cuffie, impostazioni) distanziati dal bordo destro */
-#app-mount .panels__5e434 .buttons__37e49 {
+#app-mount .panels_pog62O .buttons_g6VwXp {
     gap: 2px !important;
     margin-right: 2px !important;
 }
@@ -702,8 +700,8 @@ div#app-mount [class*="folderGuildsList_"] {
    FINESTRA IMPOSTAZIONI: TRASPARENZA TOTALE (Stile Versione 4.3.1)
    ============================================================ */
 /* Rimuove l'alone scuro di sfondo del backdrop senza toccare la visibilità del menù */
-#app-mount .layerContainer__59d0d [class*="backdrop_"],
-#app-mount [class*="backdrop__"] {
+#app-mount .layerContainer_VVADeK [class*="backdrop_"],
+#app-mount [class*="backdrop_"] {
     background: transparent !important;
     background-color: transparent !important;
     backdrop-filter: none !important;
@@ -711,9 +709,9 @@ div#app-mount [class*="folderGuildsList_"] {
 }
 
 /* Rende trasparente il contenitore modale e i suoi scroller interni */
-#app-mount .container__8a031.modal_e44912,
-#app-mount .modalContent_e44912,
-#app-mount .modalContentInner_e44912,
+#app-mount .container_dvN-MP.modal__F9ieB,
+#app-mount .modalContent__F9ieB,
+#app-mount .modalContentInner__F9ieB,
 #app-mount .container_abd9a8,
 #app-mount .sidebar__409aa,
 #app-mount .content_e9e3ed,
@@ -730,7 +728,7 @@ div#app-mount [class*="folderGuildsList_"] {
    MENU A TENDINA: BLUR PROFONDO & FIX BORDI SPIGOLOSI
    ============================================================ */
 #app-mount .popout__76f04,
-#app-mount .layerContainer__59d0d [class*="popout_"] {
+#app-mount .layerContainer_VVADeK [class*="popout_"] {
     background: transparent !important;
     background-color: transparent !important;
     box-shadow: none !important;
@@ -742,7 +740,7 @@ div#app-mount [class*="folderGuildsList_"] {
 #app-mount [data-mana-component="select-list-box"],
 #app-mount div[role="listbox"],
 #app-mount .popout__76f04 [class*="listbox_"],
-#app-mount .layerContainer__59d0d div[role="listbox"] {
+#app-mount .layerContainer_VVADeK div[role="listbox"] {
     background-color: rgba(10, 14, 22, 0.75) !important;
     backdrop-filter: blur(120px) !important;
     -webkit-backdrop-filter: blur(120px) !important;
@@ -772,7 +770,7 @@ div#app-mount [class*="folderGuildsList_"] {
 /* ============================================================
    BARRA TEST MICROFONO: LISCIA E CONTINUA (SENZA TRATTINI)
    ============================================================ */
-#app-mount .wrapper__06283,
+#app-mount .wrapper_0EQxEk,
 #app-mount [class*="micTest_"] [class*="wrapper_"] {
     background: transparent !important;
     background-color: transparent !important;
@@ -781,7 +779,7 @@ div#app-mount [class*="folderGuildsList_"] {
 }
 
 /* 1. Il binario di base a riposo: satinato e liscio */
-#app-mount .container__06283,
+#app-mount .container_0EQxEk,
 #app-mount [class*="micTest_"] [class*="container_"] {
     position: relative !important;
     background: rgba(255, 255, 255, 0.08) !important;
@@ -795,12 +793,12 @@ div#app-mount [class*="folderGuildsList_"] {
 }
 
 /* 2. Rimuove l'SVG a tacche e rettangolo scuro */
-#app-mount svg.notches__06283 {
+#app-mount svg.notches_0EQxEk {
     display: none !important;
 }
 
 /* 3. La barra verde continua e liscia che si espande con il volume */
-#app-mount .progress__06283,
+#app-mount .progress_0EQxEk,
 #app-mount [class*="micTest_"] [class*="progress_"] {
     position: absolute !important;
     top: 0 !important;
@@ -817,11 +815,11 @@ div#app-mount [class*="folderGuildsList_"] {
 /* ============================================================
    RIMOZIONE CONTORNO/SFONDO SCURO HOVER SU MESSAGGI RICEVUTI & AIUTO
    ============================================================ */
-#app-mount .trailing_c38106 .iconWrapper__468db,
-#app-mount .trailing_c38106 .iconWrapper__468db:hover,
-#app-mount .trailing_c38106 .clickable__81391,
-#app-mount .trailing_c38106 .clickable__81391:hover,
-#app-mount .trailing_c38106 .clickable__81391:active {
+#app-mount .trailing_3zSH5d .iconWrapper_8_fPij,
+#app-mount .trailing_3zSH5d .iconWrapper_8_fPij:hover,
+#app-mount .trailing_3zSH5d .clickable_fErCLM,
+#app-mount .trailing_3zSH5d .clickable_fErCLM:hover,
+#app-mount .trailing_3zSH5d .clickable_fErCLM:active {
     background: transparent !important;
     background-color: transparent !important;
     box-shadow: none !important;
@@ -832,7 +830,7 @@ div#app-mount [class*="folderGuildsList_"] {
 /* ============================================================
    TOOLBAR: ACCOSTAMENTO PULITO A SINISTRA DELL'INBOX
    ============================================================ */
-#app-mount .toolbar__9293f,
+#app-mount .toolbar_ybUK7Z,
 #app-mount [class*="toolbar_"] {
     display: flex !important;
     align-items: center !important;
@@ -844,7 +842,7 @@ div#app-mount [class*="folderGuildsList_"] {
     position: relative !important;
 }
 
-#app-mount .inviteToolbar__133bf,
+#app-mount .inviteToolbar_zrUwGA,
 #app-mount [class*="inviteToolbar_"] {
     display: flex !important;
     align-items: center !important;
@@ -857,7 +855,7 @@ div#app-mount [class*="folderGuildsList_"] {
 /* ============================================================
    ELEMENTI INTERNI ED EFFETTI
    ============================================================ */
-#app-mount .channelTextArea_f75fb0 {
+#app-mount .channelTextArea_z_gUBg {
     background: rgba(17,22,34,.58) !important;
     border: 1px solid rgba(255,255,255,.13) !important;
     box-shadow:
@@ -867,12 +865,12 @@ div#app-mount [class*="folderGuildsList_"] {
     border-radius: 12px !important;
 }
 
-#app-mount .channelTextArea_f75fb0:hover {
+#app-mount .channelTextArea_z_gUBg:hover {
     background: rgba(21,27,42,.66) !important;
     border-color: rgba(255,255,255,.20) !important;
 }
 
-#app-mount .channelTextArea_f75fb0:focus-within {
+#app-mount .channelTextArea_z_gUBg:focus-within {
     border-color: rgba(64,156,255,.58) !important;
     box-shadow:
         0 10px 34px rgba(0,0,0,.22),
@@ -881,38 +879,38 @@ div#app-mount [class*="folderGuildsList_"] {
 }
 
 .wrapper__2ea32 .link__2ea32,
-.channel__972a0 .interactive_bf202d,
-.member_c8ffbb {
+.channel_zln_tS .interactive_nl_k3a,
+.member_86es0b {
     border-radius: 10px;
     transition: background-color 150ms ease, transform 150ms ease;
 }
 
 .wrapper__2ea32 .link__2ea32:hover,
-.channel__972a0 .interactive_bf202d:hover,
-.member_c8ffbb:hover {
+.channel_zln_tS .interactive_nl_k3a:hover,
+.member_86es0b:hover {
     background: rgba(255,255,255,.055) !important;
 }
 
 .wrapper__2ea32.modeSelected__2ea32 .link__2ea32,
-.channel__972a0 .interactiveSelected__972a0 {
+.channel_zln_tS .interactiveSelected_zln_tS {
     background: linear-gradient(180deg, rgba(255,255,255,.115), rgba(255,255,255,.07)) !important;
     box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
 }
 
-.wrapper_cc5dd2,
-.wrapper__6e9f8,
-.svg_cc5dd2,
-.icon__6e9f8 {
+.wrapper_hqZPsU,
+.wrapper_JJ-hgR,
+.svg_hqZPsU,
+.icon_JJ-hgR {
     border-radius: 14px !important;
 }
 
-.wrapper__6e9f8 .childWrapper__6e9f8,
-.wrapper__6e9f8 .icon__6e9f8 {
+.wrapper_JJ-hgR .childWrapper_JJ-hgR,
+.wrapper_JJ-hgR .icon_JJ-hgR {
     transition: border-radius 180ms ease, transform 180ms cubic-bezier(.2,.8,.2,1), filter 180ms ease;
 }
 
-.wrapper__6e9f8:hover .childWrapper__6e9f8,
-.wrapper__6e9f8:hover .icon__6e9f8 {
+.wrapper_JJ-hgR:hover .childWrapper_JJ-hgR,
+.wrapper_JJ-hgR:hover .icon_JJ-hgR {
     border-radius: 11px !important;
     transform: scale(1.035);
 }
@@ -925,14 +923,14 @@ button:active:not(:disabled) {
     transform: scale(.97);
 }
 
-.menu_c1e9c4,
-.contentWrapper__08434,
-.root__49fc1,
-.autocomplete__6b0e0,
+.menu_M3qk4j,
+.contentWrapper_58b0l2,
+.root__KoJTP,
+.autocomplete_rg6La1,
 .container__55c99,
 .messagesPopoutWrap__432f4,
 .popout__76f04,
-.outer_c0bea0.user-profile-popout {
+.outer_P1YEjQ.user-profile-popout {
     border: 1px solid rgba(255,255,255,.13) !important;
     box-shadow:
         0 24px 80px rgba(0,0,0,.42),
@@ -940,27 +938,27 @@ button:active:not(:disabled) {
     border-radius: 14px !important;
 }
 
-.searchBar__97492,
-.searchBar__5ec2f,
-.input__0f084,
-.input_f8bc55 {
+.searchBar_i16Ad0,
+.searchBar_wVFOQW,
+.input_0PLWhS,
+.input_0PLWhS {
     border-radius: 10px !important;
     background: rgba(255,255,255,.055) !important;
     border: 1px solid rgba(255,255,255,.09) !important;
 }
 
-.reaction__23977 {
+.reaction_MmKct8 {
     background: rgba(255,255,255,.045) !important;
     border: 1px solid rgba(255,255,255,.09) !important;
     border-radius: 9px !important;
 }
 
-.reaction__23977:hover {
+.reaction_MmKct8:hover {
     background: rgba(255,255,255,.08) !important;
     border-color: rgba(255,255,255,.16) !important;
 }
 
-.embedFull__623de,
+.embedFull_XyW1ZT,
 .hljs {
     background-color: rgba(8,12,22,.46) !important;
     border: 1px solid rgba(255,255,255,.10) !important;
@@ -968,7 +966,7 @@ button:active:not(:disabled) {
     border-radius: 10px !important;
 }
 
-.outer_c0bea0 {
+.outer_P1YEjQ {
     box-shadow:
         0 22px 70px rgba(0,0,0,.36),
         inset 0 1px 0 rgba(255,255,255,.08) !important;
